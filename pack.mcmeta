@@ -1,0 +1,7 @@
+{
+    "pack": {
+        "description": "Iron, Gold, amd copper ores always drop 1 item.",
+        "min_format": [121, 0],
+        "max_format": [121, 0]
+    }
+}
